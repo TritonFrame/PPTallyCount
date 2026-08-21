@@ -1,0 +1,2 @@
+# PPTallyCount
+PrivacyPolicy for TallyCount
